@@ -2,5 +2,7 @@
   "code": "tds-1455c9e187",
   "orders": 14,
   "revenue": 1389,
-  "top_item": "tea"
+  "top_item": "tea",
+  "version": 2,
+  "currency": "INR"
 }
